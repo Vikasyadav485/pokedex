@@ -1,0 +1,140 @@
+*{
+  padding:0;
+  margin:0;
+}
+
+body{
+  font-family: sans-serif;
+}
+
+
+nav{
+  padding-top: 10px;
+  height: 100vh;
+  width: 20vw;
+  background-color: #eee;
+  position: fixed;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+a{
+  color: #666;
+  text-decoration: none;
+}
+
+.nav-item{
+  width: 100%;
+  font-size: 1.5em;
+  padding: 0.2em 0.8em;
+}
+
+.nav-item:hover {
+  border-top: 2px solid #dadada;
+  border-bottom: 2px solid #dadada;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#card-container {
+  width: 80%;
+  margin-left: 20%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: space-evenly;
+}
+
+.card {
+  height: 44vh;
+  width: 30vh;
+  background-color: #eee;
+  border: 1px solid #dadada;
+  border-radius: 0.5em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-content: center;
+  padding: 0.5em;
+  margin-top: 3vh;
+  box-shadow: 2px 2px 10px -4px #430f26;
+}
+
+.card:hover {
+  box-shadow: 4px 4px 15px #430f26;
+}
+
+.image-container {
+  width: 100%;
+  height: 58%;
+  background-color: #dfdfdf;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  width: 80%;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 6%;
+}
+
+.name {
+  text-transform: capitalize;
+  font-size: 1.5em;
+  color: #666;
+  font-weight: 600;
+}
+
+.types {
+  text-transform: capitalize;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: 600;
+  height: 100%;
+}
+
+.type {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #eee;
+  height: 100%;
+  padding: 0 0.4em 0 0.4em;
+  border-radius: 0.2em;
+}
+
+.light-font{
+  color: #efefef;
+}
+
+.stats {
+  height: 30%;
+}
+
+.stat:last-child{
+  border: none;
+}
+
+.stat{
+  color: #777;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 16%; 
+  border-bottom:1px solid#aaa;
+}
+
+.stat .name {
+  font-weight: 600;
+  font-size: 0.9em;
+}
